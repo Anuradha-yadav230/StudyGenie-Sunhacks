@@ -1,0 +1,7 @@
+{
+  "name": "StudyGenie: AI Study Guide Generator",
+  "description": "An AI-powered tool to transform your study notes into interactive learning aids. Paste your text to automatically generate summaries, quizzes, flashcards, and get answers from a personalized AI tutor.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
